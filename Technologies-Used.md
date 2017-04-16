@@ -1,0 +1,18 @@
+For this project we used many technologies and libraries. I have put a list of them below for reference.
+
+## Language
+We selected NodeJS as the language to use for this project.
+
+## Libraries
+We used node to run the server.
+
+We used JSdom to connect the server to the database and get information from it.
+
+For sending data from the server to the individual HTML pages, we used the EJS templating engine.
+
+For interacting with the data on the client side and sending modifications to the server, we used JQuery and AJAX.
+
+For the aesthetic look of the pages, we used Bootstrap.
+
+## Database
+We used PostgreSQL in the creation of our database for this project.
