@@ -1,0 +1,1 @@
+This project is being created to help improve communication about technology related topics throughout the individuals involved in education in Kansas.
