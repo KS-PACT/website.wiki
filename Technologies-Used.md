@@ -4,7 +4,7 @@ For this project we used many technologies and libraries. I have put a list of t
 We selected NodeJS as the language to use for this project.
 
 ## Libraries
-We used node to run the server. You can download NodeJS here: https://nodejs.org/en/download/
+We used the NodeJS prompt to run the server. You can download NodeJS here: https://nodejs.org/en/download/
 
 We used JSdom to connect the server to the database and get information from it.
 
