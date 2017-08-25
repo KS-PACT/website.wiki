@@ -7,7 +7,8 @@ This page is a step-by-step instruction manual on how to setup this website for 
 5. Create a new directory within the initial website directory called "modules".
 6. Navigate inside of the modules directory.
 7. Install the express library by typing "npm install express --save".
-  * This command is using the built in NodeJS package installer to install the package specified by the third word. The "--save" flag at the end of the command means that it is going to add that library to the list of dependencies for this software.
+  * This command is using the built in NodeJS package installer to install the package specified by the third word.
+  * The "--save" flag at the end of the command means that it is going to add that library to the list of dependencies for this software.
 8. Install the EJS library by typing "npm install ejs --save".
 9. Install the body-parser library by typing "npm install body-parser --save".
 10. Install the express-session library by typing "npm install express-session --save".
