@@ -1,4 +1,4 @@
-On this page, I will walk you through step-by-step how you are going to setup this website for a Windows machine. The instructions used to do the installation of this website for other operating systems might be very similar, but there will most likely be some small differences.
+This page is a step-by-step instruction manual on how to setup this website for a Windows machine. The instructions are written for a Windows operating system, but will most likely apply for the most part to other operating systems.
 
 1. Download the source code from this GitHub repository onto your local computer.
 2. Download NodeJS onto your local computer using the instructions found here: https://nodejs.org/en/download/
@@ -7,7 +7,7 @@ On this page, I will walk you through step-by-step how you are going to setup th
 5. Create a new directory within the initial website directory called "modules".
 6. Navigate inside of the modules directory.
 7. Install the express library by typing "npm install express --save".
-7. a. This command is using the built in NodeJS package installer to install the package specified by the third word. The "--save" flag at the end of the command means that it is going to add that library to the list of dependencies for this software.
+  * This command is using the built in NodeJS package installer to install the package specified by the third word. The "--save" flag at the end of the command means that it is going to add that library to the list of dependencies for this software.
 8. Install the EJS library by typing "npm install ejs --save".
 9. Install the body-parser library by typing "npm install body-parser --save".
 10. Install the express-session library by typing "npm install express-session --save".
@@ -30,4 +30,16 @@ On this page, I will walk you through step-by-step how you are going to setup th
         Port: 5432 (just press enter since this is the default)
         Username: kspact
         Password: kspact
-22. 
+22. Open the directory of files that you got from this GitHub repository.
+23. Within the website directory, there is a directory called "db" that contains all the scripts to setup the database.
+24. Determine the location of the "db" directory from the drive (ex: C or D drive) level.
+25. Back in the SQL Shell prompt, type "\i '<path-to-db-directory>/CreateTables.sql';" to create the required tables.
+  * Keep in mind that the slashes in the path to the file to import need to be forward slashes.
+  * Make sure that you are using single quotes around the file path, not double quotes.
+26. Back in the SQL Shell prompt, type "\i '<path-to-db-directory>/CreateViews.sql';" to create the required views.
+27. Back in the SQL Shell prompt, type "\i '<path-to-db-directory>/AddTestData.sql';" to add test data.
+28. Close the SQL Shell prompt.
+29. Go to the NodeJS prompt and navigate to the "website" directory which is the root of the files from this GitHub repository.
+30. To start the website locally, type the command "node server.js".
+  * Keep in mind that this starts the server. When this prompt is closed or interrupted, the server will crash and will no longer server the website.
+31. Open a web browser and go to "localhost:8080".
